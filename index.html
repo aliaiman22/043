@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alia Iman Resume</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #e9e9e9;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1d1d1d;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  margin: auto;
+  background: #f3f3f3;
+  padding: 16mm 16mm 12mm 16mm;
+}
+
+/* HEADER */
+.name {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.role {
+  font-size: 16px;
+  color: #2f8a95;
+  margin-bottom: 10px;
+}
+
+.summary {
+  font-size: 13.5px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+/* CONTACT */
+.contact-wrap {
+  border-top: 2px solid #516072;
+  border-bottom: 2px solid #516072;
+  padding: 10px 0;
+  margin: 0 -16mm 14px -16mm;
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 12px;
+}
+
+/* LAYOUT */
+.columns {
+  display: flex;
+  gap: 30px;
+}
+
+.left, .right {
+  width: 50%;
+}
+
+/* SECTION */
+.section {
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+/* ITEMS */
+.entry {
+  margin-bottom: 14px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.subtitle {
+  font-size: 13px;
+  margin-bottom: 3px;
+}
+
+.desc {
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: #555;
+}
+
+/* TAGS */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background: #bcc5d5;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.outline-chip {
+  border: 1.4px solid #6a7585;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  background: transparent;
+}
+
+/* LANGUAGE */
+.language-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.language-level {
+  font-size: 12px;
+  color: #2f8a95;
+}
+
+/* PRINT */
+@media print {
+  body {
+    background: #f3f3f3;
+  }
+
+  .page {
+    margin: 0;
+    box-shadow: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<div class="name">Alia Iman</div>
+<div class="role">AI Student</div>
+
+<div class="summary">
+AI student focused on building practical, efficient solutions in automation, data analysis, and chatbot development, with a strong drive for real-world impact.
+</div>
+
+<div class="contact-wrap">
+  <div class="contact">
+    <span>23003376043@skt.umt.edu.pk</span>
+    <span>03446824086</span>
+    <span>Sialkot , Pakistan</span>
+  </div>
+</div>
+
+<div class="columns">
+
+<!-- LEFT -->
+<div class="left">
+
+<div class="section">
+<div class="section-title">Learning Work Experience</div>
+<div class="entry">
+<div class="title">Self-Learning AI Enthusiast</div>
+<div class="subtitle">Independent Learning</div>
+<div class="desc">
+Learning AI, automation, and data analysis concepts. Practicing problem-solving and coding skillsExploring real-world applications of artificial intelligence
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">Projects</div>
+
+<div class="entry">
+<div class="title">Automated Email Generation Agent</div>
+<div class="subtitle">AI Developer</div>
+<div class="desc">
+Built email automation system using n8n + LLMs Auto-classifies emails and generates replies Reduced drafting time by ~68%
+</div>
+</div>
+
+<div class="entry">
+<div class="title">Tailor Shop Management System</div>
+<div class="subtitle">C++ Developer</div>
+<div class="desc">
+Developed OOP-based system for order & billing management Implemented customer IDs and loyalty tracking
+</div>
+</div>
+
+<div class="entry">
+<div class="title">MediQuery – Medical Chatbot</div>
+<div class="subtitle">AI Developer</div>
+<div class="desc">
+Developed a dataset-driven medical chatbot that provides symptom-based guidance using AI and structured medical data.
+</div>
+</div>
+
+</div>
+
+<div class="section">
+<div class="section-title">Education</div>
+<div class="entry">
+<div class="title">BS Artificial Intelligence</div>
+<div class="subtitle">University of Management and Technology (UMT)</div>
+</div>
+</div>
+
+<div class="section">
+<div class="title" style="margin-bottom:4px;">Tools & Technologies</div>
+<div class="desc">Python, Pandas, OpenAI API, n8n, Gradio</div>
+</div>
+
+</div>
+
+<!-- RIGHT -->
+<div class="right">
+
+<div class="section">
+<div class="section-title">Skills</div>
+<div class="chips">
+<span class="chip">Python</span>
+<span class="chip">C++</span>
+<span class="chip">Machine Learning</span>
+<span class="chip">Chatbot Development</span>
+<span class="chip">n8n Automation</span>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">Achievements</div>
+<div class="entry">
+<div class="title">Academic Projects in AI & Automation</div>
+<div class="subtitle">University of Management & Technology</div>
+<div class="desc">
+Successfully developed multiple AI-based projects, including chatbot and automation systems
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">Certificates</div>
+
+<div class="entry">
+<div class="title">AI Fundamentals</div>
+<div class="subtitle">Google</div>
+</div>
+
+<div class="entry">
+<div class="title">Soft Skills Training</div>
+<div class="subtitle">OEC & ICMPD</div>
+</div>
+
+</div>
+
+<div class="section">
+<div class="section-title">Relevant Coursework</div>
+<div class="entry">
+<div class="title">University of Management & Technology</div>
+<div class="desc">
+Artificial Intelligence, Machine Learning, Data Structures, Database Systems
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="section-title">Languages</div>
+<div class="language-name">English</div>
+<div class="language-level">Professional Working Proficiency</div>
+</div>
+
+<div class="section">
+<div class="section-title">Interests</div>
+<div class="chips">
+<span class="outline-chip">Automation</span>
+<span class="outline-chip">Technology</span>
+<span class="outline-chip">Problem Solving</span>
+<span class="outline-chip">Learning New Tools</span>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
